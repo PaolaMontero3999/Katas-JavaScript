@@ -52,8 +52,8 @@ busqPrimerDiv.after(p);
 /* 2.9 Inserta p con el texto 'Voy dentro!', dentro de todos los div con la clase .fn-insert-here */
 const busqAllDivs = document.querySelectorAll("div.fn-insert-here");
 
-for (const index in busqAllDivs) {
-    p = document.createElement("p");
-    p.textContent = 'Voy en medio!';
-    busqAllDivs[index].appendChild(p);   
+for (const div of busqAllDivs) {
+    const p = document.createElement("p");
+    p.textContent = 'Voy dentro!';
+    div.appendChild(p);
 }
